@@ -1,0 +1,18 @@
+﻿models:
+  - name: facebook/opt-125m
+    variant: base
+  - name: facebook/opt-125m
+    variant: bnb_4bit
+
+perplexity:
+  mode: canonical
+  dataset: wikitext2
+  split: test
+  seq_len: 2048
+  full_corpus: true
+
+lm_eval:
+  tasks: [hellaswag, arc_easy, piqa]
+  num_fewshot: 0
+  batch_size: 1
+  limit: null

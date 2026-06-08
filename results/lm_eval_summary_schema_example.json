@@ -1,0 +1,11 @@
+﻿{
+  "status": "schema_example",
+  "tasks": ["hellaswag"],
+  "results": {
+    "hellaswag": {
+      "acc": 0.0,
+      "acc_norm": 0.0
+    }
+  },
+  "note": "Example schema only; not an observed benchmark result."
+}

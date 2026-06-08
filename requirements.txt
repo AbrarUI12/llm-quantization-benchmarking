@@ -1,0 +1,10 @@
+﻿torch
+transformers
+accelerate
+datasets
+numpy
+matplotlib
+bitsandbytes
+lm-eval[hf]
+sentencepiece
+safetensors

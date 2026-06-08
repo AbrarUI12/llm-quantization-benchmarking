@@ -1,0 +1,23 @@
+﻿models:
+  - name: sshleifer/tiny-gpt2
+    dtype: float32
+    device: auto
+
+perplexity:
+  mode: proxy
+  dataset: wikitext2
+  split: validation
+  seq_len: 128
+  max_examples: 8
+
+runtime:
+  prompt: Explain language model quantization in one sentence.
+  max_new_tokens: 16
+  warmup_runs: 1
+  measured_runs: 3
+
+lm_eval:
+  tasks: [hellaswag]
+  limit: 5
+  num_fewshot: 0
+  batch_size: 1
